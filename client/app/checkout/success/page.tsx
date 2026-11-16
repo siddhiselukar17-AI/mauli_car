@@ -21,12 +21,12 @@ export default function CheckoutSuccess() {
     <div aria-hidden="true" className={`mx-auto flex h-16 w-16 items-center justify-center rounded-full text-2xl ${cancelled ? 'bg-red-100 text-red-700' : 'bg-moss/15 text-moss'}`}>{cancelled ? '×' : '✓'}</div>
     <p className="mt-8 text-xs font-bold uppercase tracking-[.2em] text-rust">{cancelled ? 'Order cancelled' : 'Demo order confirmed'}</p>
     <h1 className="mt-3 font-display text-5xl font-bold">{cancelled ? 'This order was cancelled.' : 'You’re all set.'}</h1>
-    <p className="mx-auto mt-5 max-w-lg text-black/60">{cancelled ? 'View the order details for its current status.' : 'Your demo order was saved successfully. No real payment was processed.'}</p>
+    <p className="mx-auto mt-5 max-w-lg text-muted">{cancelled ? 'View the order details for its current status.' : 'Your demo order was saved successfully. No real payment was processed.'}</p>
     <p className="mt-6 break-all rounded-xl bg-white p-4 font-mono text-sm">Order ID: {order._id}</p>
     <div className="mt-8 flex flex-wrap justify-center gap-3">
-      <Link href={`/account/orders/${order._id}`} className="rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white">View order details</Link>
-      <Link href="/account" className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">View order history</Link>
-      <Link href="/catalog" className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold">Continue shopping</Link>
+      <Link href={`/account/orders/${order._id}`} className="rounded-full bg-rust px-6 py-3 text-sm font-semibold text-white">View order details</Link>
+      <Link href="/account" className="rounded-full border border-line px-6 py-3 text-sm font-semibold">View order history</Link>
+      <Link href="/catalog" className="rounded-full border border-line px-6 py-3 text-sm font-semibold">Continue shopping</Link>
     </div>
   </div>;
 }

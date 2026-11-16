@@ -7,7 +7,7 @@
       <h1 className="mt-4 max-w-3xl font-display text-6xl font-bold leading-[.95] tracking-[-.05em]">
         Good commerce starts with being clear about what you know.
       </h1>
-      <p className="mt-8 max-w-2xl text-lg leading-8 text-black/60">
+      <p className="mt-8 max-w-2xl text-lg leading-8 text-muted">
         Forge & Form is an independent automotive parts storefront concept. The
         current catalogue is seeded demo content while the inventory connection
         is defined.
@@ -33,7 +33,7 @@
           <div key={n} className="rounded-2xl bg-white p-6">
             <p className="font-display text-3xl font-bold text-rust">{n}</p>
             <h2 className="mt-8 font-display text-xl font-bold">{t}</h2>
-            <p className="mt-3 text-sm leading-6 text-black/55">{d}</p>
+            <p className="mt-3 text-sm leading-6 text-muted">{d}</p>
           </div>
         ))}
       </div>

@@ -41,28 +41,28 @@ export default async function Home() {
           <h1 className="max-w-2xl font-display text-5xl font-bold leading-[.98] tracking-[-.04em] sm:text-7xl">
             Better parts.
             <br />
-            <span className="text-black/35">Fewer maybes.</span>
+            <span className="text-muted">Fewer maybes.</span>
           </h1>
-          <p className="mt-7 max-w-lg text-base leading-7 text-black/60">
+          <p className="mt-7 max-w-lg text-base leading-7 text-muted">
             A considered catalogue of automotive essentials, built around
             clarity. Find what you need, understand what it is, and keep moving.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link
               href="/catalog"
-              className="rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white transition hover:bg-rust"
+              className="rounded-full bg-rust px-6 py-3 text-sm font-semibold text-white transition hover:bg-rust-dark"
             >
               Explore the catalogue{" "}
               <ArrowUpRight className="ml-2 inline" size={16} />
             </Link>
             <Link
               href="/about"
-              className="rounded-full border border-black/15 px-6 py-3 text-sm font-semibold"
+              className="rounded-full border border-line px-6 py-3 text-sm font-semibold"
             >
               Our standard
             </Link>
           </div>
-          <p className="mt-8 text-xs text-black/40">
+          <p className="mt-8 text-xs text-muted">
             Demo catalogue · Product details and policies are intentionally
             marked where unavailable.
           </p>
@@ -127,7 +127,7 @@ export default async function Home() {
           ))}
         </div>
       </section>
-      <section className="bg-[#eeeae3]">
+      <section className="bg-sand">
         <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
           <div className="mb-8 flex items-end justify-between">
             <div>
@@ -137,7 +137,7 @@ export default async function Home() {
               <h2 className="mt-2 font-display text-3xl font-bold">
                 Featured essentials
               </h2>
-              <p className="mt-2 text-sm text-black/50">
+              <p className="mt-2 text-sm text-muted">
                 Demo products for exploring the experience.
               </p>
             </div>
@@ -153,7 +153,7 @@ export default async function Home() {
             {products.length ? (
               products.map((p) => <ProductCard key={p._id} product={p} />)
             ) : (
-              <p className="text-sm text-black/50">
+              <p className="text-sm text-muted">
                 Connect the API or run the seed script to load demo products.
               </p>
             )}
@@ -179,7 +179,7 @@ export default async function Home() {
             <h3 className="mt-5 font-display text-lg font-bold">
               Clear by default
             </h3>
-            <p className="mt-2 text-sm leading-6 text-black/55">
+            <p className="mt-2 text-sm leading-6 text-muted">
               No invented fitment, ratings, warranties, or delivery claims.
             </p>
           </div>
@@ -188,7 +188,7 @@ export default async function Home() {
             <h3 className="mt-5 font-display text-lg font-bold">
               Workshop-minded
             </h3>
-            <p className="mt-2 text-sm leading-6 text-black/55">
+            <p className="mt-2 text-sm leading-6 text-muted">
               A focused catalogue for the parts that keep a vehicle in motion.
             </p>
           </div>
@@ -197,7 +197,7 @@ export default async function Home() {
             <h3 className="mt-5 font-display text-lg font-bold">
               Ready to extend
             </h3>
-            <p className="mt-2 text-sm leading-6 text-black/55">
+            <p className="mt-2 text-sm leading-6 text-muted">
               Built for a future inventory connection without tying the UI to a
               database.
             </p>

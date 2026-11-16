@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import { StoreShell } from "../components/StoreShell";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space" });
+const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", weight: ["500","600","700","800"] });
 export const metadata: Metadata = {
   title: "Forge & Form | Automotive parts, thoughtfully sourced",
   description: "A demo automotive parts storefront.",
@@ -14,7 +14,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${space.variable}`}>
+      <body className={`${inter.variable} ${manrope.variable}`}>
         <StoreShell>{children}</StoreShell>
       </body>
     </html>

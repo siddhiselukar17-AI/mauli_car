@@ -14,12 +14,12 @@ export default function Cart() {
       {items.length === 0 ? (
         <div className="mt-10 rounded-2xl bg-white p-8 text-center">
           <p className="font-display text-2xl font-bold">Your cart is empty</p>
-          <p className="mt-2 text-sm text-black/50">
+          <p className="mt-2 text-sm text-muted">
             Browse the demo catalogue to add your first part.
           </p>
           <Link
             href="/catalog"
-            className="mt-6 inline-block rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white"
+            className="mt-6 inline-block rounded-full bg-rust px-6 py-3 text-sm font-semibold text-white"
           >
             Browse parts
           </Link>
@@ -33,7 +33,7 @@ export default function Cart() {
             >
               <div>
                 <p className="font-display font-bold">{i.product.name}</p>
-                <p className="mt-1 text-sm text-black/50">
+                <p className="mt-1 text-sm text-muted">
                   ₹{i.product.price.toLocaleString("en-IN")}
                 </p>
               </div>
@@ -46,7 +46,7 @@ export default function Cart() {
                   onChange={(e) =>
                     setQuantity(i.product._id, Number(e.target.value))
                   }
-                  className="w-16 rounded-lg border border-black/15 px-2 py-2"
+                  className="w-16 rounded-lg border border-line px-2 py-2"
                 />
                 <button
                   onClick={() => remove(i.product._id)}
