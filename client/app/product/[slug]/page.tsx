@@ -31,10 +31,10 @@ export default async function ProductPage({
           <p className="text-xs font-bold uppercase tracking-[.2em] text-rust">
             {p.category} · {p.brand}
           </p>
-          <h1 className="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+          <h1 className="mt-4 font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
             {p.name}
           </h1>
-          <p className="mt-6 font-display text-3xl font-extrabold text-navy">
+          <p className="mt-6 font-display text-3xl font-bold text-navy">
             ₹{p.price.toLocaleString("en-IN")}
           </p>
           <p className="mt-6 max-w-xl leading-7 text-muted">
@@ -43,24 +43,17 @@ export default async function ProductPage({
           <div className="mt-7 flex items-center gap-2 text-sm text-moss">
             <Check size={17} />{" "}
             {p.stockQuantity > 0
-              ? "In stock · demo availability"
+              ? "In stock"
               : "Unavailable"}
           </div>
           <ProductPurchase product={p} />
-          <div className="mt-8 rounded-2xl border border-line bg-white p-5">
+          <div className="mt-8 rounded-lg border border-line bg-white p-5">
             <p className="text-xs font-bold uppercase tracking-[.16em]">
               Product notes
             </p>
             <div className="mt-4 grid gap-3 text-sm text-muted">
               <span>SKU: {p.sku}</span>
-              <span className="flex gap-2">
-                <Info size={16} /> Vehicle compatibility is not available in
-                this demo catalogue.
-              </span>
-              <span className="flex gap-2">
-                <Info size={16} /> Warranty, delivery, and payment terms are not
-                yet defined.
-              </span>
+              <span className="flex gap-2"><Info size={16} /> Please confirm vehicle compatibility with our team before ordering.</span>
             </div>
           </div>
           <div className="mt-8">

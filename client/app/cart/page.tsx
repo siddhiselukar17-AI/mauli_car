@@ -12,14 +12,14 @@ export default function Cart() {
         Ready when you are.
       </h1>
       {items.length === 0 ? (
-        <div className="mt-10 rounded-2xl bg-white p-8 text-center">
+        <div className="mt-10 rounded-lg bg-white p-8 text-center">
           <p className="font-display text-2xl font-bold">Your cart is empty</p>
           <p className="mt-2 text-sm text-muted">
-            Browse the demo catalogue to add your first part.
+            Browse the catalogue to add your first product.
           </p>
           <Link
             href="/catalog"
-            className="mt-6 inline-block rounded-full bg-rust px-6 py-3 text-sm font-semibold text-white"
+            className="mt-6 inline-block rounded-md bg-rust px-6 py-3 text-sm font-semibold text-white"
           >
             Browse parts
           </Link>
@@ -29,7 +29,7 @@ export default function Cart() {
           {items.map((i) => (
             <div
               key={i.product._id}
-              className="flex items-center justify-between gap-4 rounded-2xl bg-white p-5"
+              className="flex items-center justify-between gap-4 rounded-lg bg-white p-5"
             >
               <div>
                 <p className="font-display font-bold">{i.product.name}</p>
@@ -57,13 +57,13 @@ export default function Cart() {
               </div>
             </div>
           ))}
-          <div className="flex items-center justify-between rounded-2xl bg-ink p-6 text-white">
+          <div className="flex items-center justify-between rounded-lg bg-ink p-6 text-white">
             <span>Subtotal</span>
             <strong>₹{subtotal.toLocaleString("en-IN")}</strong>
           </div>
           <Link
             href="/checkout"
-            className="rounded-full bg-rust px-6 py-3 text-center text-sm font-semibold text-white"
+            className="rounded-md bg-rust px-6 py-3 text-center text-sm font-semibold text-white"
           >
             Continue to demo checkout
           </Link>
