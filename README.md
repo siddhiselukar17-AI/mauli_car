@@ -69,3 +69,4 @@ The payment step is a demo adapter only. No real payments are processed. Product
 ## Future Auto CRM boundary
 
 `server/src/modules/products/productRepository.ts` is the replacement boundary. Today it uses MongoDB when available and seeded demo data otherwise. A future adapter should implement the same repository methods, keep `externalProductId` separate from `_id`, and synchronize product records, availability, and inventory on a separately configured schedule/API contract.
+# mauli_car
